@@ -119,6 +119,36 @@ h2.st{font-size:19px;color:var(--navy);margin:20px 0 12px}
 .meal.dk{background:var(--navy);color:#fff}.dk small{color:#ffffffb3}.dk .ic2{background:#ffffff1f;color:#fff}.dk .pill{background:#ffffff1f;color:#fff}.dk .pill.v{background:#1f9d6b66;color:#c4f2dc}.dk .mn li:before{background:var(--or)}
 .mg{margin-top:16px}
 .stc{font:600 12px Rubik,system-ui,sans-serif;padding:6px 10px;border-radius:8px;background:var(--lt);color:var(--navy);white-space:nowrap;flex:none}.stc.op{background:#d9f2e7;color:#16754f}.dk .stc{background:#ffffff1f;color:#fff}.dk .stc.op{background:#1f9d6b;color:#fff}
+.fp{background:#fff;border-radius:28px;padding:14px;margin-bottom:12px}
+.fh{display:flex;align-items:center;gap:10px;padding:0 4px 12px}.fh b{display:block;font-size:15px}.fh small{color:var(--gr);font-size:12px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--b);color:var(--c);display:grid;place-items:center;font:600 14px Rubik,system-ui,sans-serif;flex:none}
+.fm{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:var(--b);cursor:pointer}
+.fm img{width:100%;height:100%;object-fit:cover;display:block}
+.fm .tag{position:absolute;left:12px;top:12px;background:#fff;padding:6px 10px;border-radius:10px}
+.cv{position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;color:var(--c)}
+.cv>.i{position:absolute;top:14px;right:16px;width:52px;height:52px;stroke-width:1.4;opacity:.85}
+.cv h2{font:600 24px/1.15 Rubik,system-ui,sans-serif;color:var(--navy);letter-spacing:-.02em}
+.fa{display:grid;grid-template-columns:1fr 1fr 42px;gap:8px;align-items:center;padding-top:12px}
+.sv{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:var(--navy);margin-right:-6px}.sv.on .i{fill:var(--navy)}
+.more,.cb{display:flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 10px;border-radius:14px;font:600 14px Rubik,system-ui,sans-serif;white-space:nowrap}.more{background:var(--lt);color:var(--navy)}.cb{background:var(--navy);color:#fff}.cb .i{width:18px;height:18px}
+
+.cp{padding:12px 4px 0;font-size:14px}.cp b{display:block;font-family:Rubik,system-ui,sans-serif;font-size:16px;margin-bottom:2px}
+.cp p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.btn .i{vertical-align:-5px;margin-right:6px}
+#chat.on{display:flex;flex-direction:column;padding:0}#chat .top{flex:none;margin:0}#cab{display:block;max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#msgs{flex:1;overflow-y:auto;padding:16px 20px;display:flex;flex-direction:column;gap:8px}
+.ctx{align-self:center;background:var(--lt);color:var(--navy);border-radius:12px;padding:8px 12px;font-size:12px;font-weight:600;text-align:center;margin-bottom:8px}
+.bb{max-width:78%;padding:10px 14px;font-size:15px;line-height:1.35;border-radius:18px;animation:bin .3s var(--spr)}
+.bb.me{align-self:flex-end;background:var(--navy);color:#fff;border-bottom-right-radius:6px}.bb.o{align-self:flex-start;background:#fff;border-bottom-left-radius:6px}
+@keyframes bin{from{opacity:0;transform:translateY(10px) scale(.96)}}
+.typ{display:flex;gap:4px;padding:14px 16px}.typ i{width:7px;height:7px;border-radius:50%;background:var(--gr);animation:bl 1s infinite}.typ i:nth-child(2){animation-delay:.15s}.typ i:nth-child(3){animation-delay:.3s}
+@keyframes bl{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+#qr{flex:none;display:flex;gap:8px;overflow-x:auto;padding:0 20px 8px;scrollbar-width:none}#qr button{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:9px 14px;font:600 13px Rubik,system-ui,sans-serif;white-space:nowrap}
+.cmp{flex:none;display:flex;gap:10px;padding:10px 20px calc(14px + env(safe-area-inset-bottom));background:#fff}.cmp input{margin:0;background:var(--bg);flex:1}
+.cmp button{width:50px;height:50px;border-radius:16px;background:var(--navy);color:#fff;display:grid;place-items:center;flex:none}
+.rv{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s var(--ease),opacity .3s}.rv.on{grid-template-rows:1fr;opacity:1}.rv>div{overflow:hidden}
+.evt .bl{color:var(--gr)}
+[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -142,6 +172,9 @@ h2.st{font-size:19px;color:var(--navy);margin:20px 0 12px}
 <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></symbol>
+<symbol id="i-bm" viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 011 1v15l-6-4-6 4V5a1 1 0 011-1z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.2-4A8 8 0 118 18.8z"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-3-7z"/></symbol>
 </defs></svg>
 <div id="app">
 
@@ -173,11 +206,10 @@ h2.st{font-size:19px;color:var(--navy);margin:20px 0 12px}
 <section class="s" id="novo">
 <header class="top"><button class="ib" data-go="mural" data-m="back" aria-label="Voltar"><i data-i="back"></i></button><h1>Novo post</h1></header>
 <label>Categoria</label><div class="ch" id="nc" style="margin-top:8px"></div>
-<label>Foto</label><div class="card" style="margin-top:8px;text-align:center;color:var(--gr);font-size:13px;padding:26px"><div class="ic2" style="margin:0 auto 10px"><i data-i="cam"></i></div><b style="color:var(--tx);font-size:15px">Adicionar foto</b><br>Compressão automática antes do envio</div>
+<label>Foto</label><input type="file" id="nf" accept="image/*" hidden>
+<div class="card" id="pk" role="button" tabindex="0" style="margin-top:8px;text-align:center;color:var(--gr);font-size:13px;padding:26px;cursor:pointer"><div class="ic2" style="margin:0 auto 10px"><i data-i="cam"></i></div><b style="color:var(--tx);font-size:15px">Adicionar foto</b><br>Compressão automática antes do envio</div>
 <label>Título<input id="nt" placeholder="Ex.: Garrafa térmica azul"></label>
 <label>Descrição<textarea id="nd" rows="3" placeholder="Conte os detalhes..."></textarea></label>
-<label>Contato (WhatsApp ou telefone)<input id="nw" type="tel" placeholder="(87) 9 0000-0000"></label>
-<label>Expira em</label><div class="ch" id="ne" style="margin-top:8px"></div>
 <button class="btn" id="ngo">Publicar</button>
 </section>
 
@@ -186,20 +218,27 @@ h2.st{font-size:19px;color:var(--navy);margin:20px 0 12px}
 <div id="dv"></div>
 </section>
 
+<section class="s" id="chat">
+<header class="top"><button class="ib" id="cbk" aria-label="Voltar"><i data-i="back"></i></button><span class="av" id="cav"></span><div style="flex:1;min-width:0"><h1 id="cnm" style="font-size:18px"></h1><small id="cab"></small></div></header>
+<div id="msgs"></div><div id="qr"></div>
+<div class="cmp"><input id="cin" placeholder="Escreva uma mensagem" autocomplete="off"><button id="csd" aria-label="Enviar"><i data-i="send"></i></button></div>
+</section>
+
 <section class="s" id="calendario">
-<header class="top"><div style="flex:1"><h1>Calendário</h1><small>Campus Juazeiro - BA</small></div><button class="ib fill" data-go="data" aria-label="Nova data"><i data-i="plus"></i></button></header>
+<header class="top"><div style="flex:1"><h1>Calendário</h1><small>Campus Juazeiro - BA</small></div><button class="ib fill" data-go="data" aria-label="Novo evento"><i data-i="plus"></i></button></header>
 <div class="seg" style="--i:0"><button class="on" data-go="calendario">Calendário</button><button data-go="frequencia">Frequência</button></div>
 <div class="card" style="border-radius:24px"><div class="cm"><button class="ib" id="pm" aria-label="Mês anterior"><i data-i="back"></i></button><h2 id="mt"></h2><button class="ib" id="nm" aria-label="Próximo mês" style="margin:0 -8px 0 0"><i data-i="chr"></i></button></div><div class="cal" id="cg"></div></div>
 <h2 class="st">Próximos eventos</h2><div id="ev"></div>
 </section>
 
 <section class="s" id="data">
-<header class="top"><button class="ib" data-go="calendario" data-m="back" aria-label="Voltar"><i data-i="back"></i></button><h1>Data personalizada</h1></header>
+<header class="top"><button class="ib" data-go="calendario" data-m="back" aria-label="Voltar"><i data-i="back"></i></button><h1>Evento personalizado</h1></header>
 <label>Título<input id="dt" placeholder="Ex: P2 FT1"></label>
 <label>Data<input id="dd" type="date"></label>
 <label>Horário<input id="dh" type="time"></label>
-<div class="card row" style="margin-top:24px"><b>Lembrete no dia</b><button class="sw on" role="switch" aria-checked="true" aria-label="Lembrete no dia"></button></div>
-<button class="btn" id="dgo">Salvar data personalizada</button>
+<div class="card" style="margin-top:24px"><div class="row"><div><b>Lembrete</b><br><small style="color:var(--gr)">Avisar sobre este evento</small></div><button class="sw" id="rsw" role="switch" aria-checked="false" aria-label="Ativar lembrete"></button></div>
+<div class="rv" id="rv"><div><div class="ch" id="rc" style="margin:14px 0 0;padding:0"></div></div></div></div>
+<button class="btn" id="dgo">Salvar evento personalizado</button>
 </section>
 
 <section class="s" id="frequencia">
@@ -254,8 +293,8 @@ const EASE='cubic-bezier(.32,.72,0,1)',OUT='cubic-bezier(.2,.8,.2,1)',SPR='cubic
 const ic=n=>`<svg class="i"><use href="#i-${n}"/></svg>`;
 const icons=r=>(r||document).querySelectorAll('i[data-i]').forEach(e=>e.outerHTML=ic(e.dataset.i));
 const fade=el=>el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:D(240),easing:OUT});
-const LS=(k,d)=>{try{return JSON.parse(localStorage.getItem('uni_'+k))??d}catch(e){return d}},SV=(k,v)=>{try{localStorage.setItem('uni_'+k,JSON.stringify(v))}catch(e){}};
-let th;const toast=m=>{const t=$('#to');t.textContent=m;t.classList.add('on');clearTimeout(th);th=setTimeout(()=>t.classList.remove('on'),2200)};
+const LS=(k,d)=>{try{return JSON.parse(localStorage.getItem('uni_'+k))??d}catch(e){return d}},SV=(k,v)=>{try{localStorage.setItem('uni_'+k,JSON.stringify(v));return 1}catch(e){return 0}};
+let th;const toast=(m,ms=2200)=>{const t=$('#to');t.textContent=m;t.classList.add('on');clearTimeout(th);th=setTimeout(()=>t.classList.remove('on'),ms)};
 const bad=(el,m)=>{el.animate([{transform:'none'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(-3px)'},{transform:'none'}],{duration:D(280)});el.focus();toast(m);return 0};
 const okMail=v=>/\S+@\S+\.\S+/.test(v);
 function tween(el,to){const from=el._v??0;el._v=to;if(RM||from===to){el.textContent=to;return}const t0=performance.now();(function f(t){const k=Math.min((t-t0)/380,1),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(f)})(t0)}
@@ -288,20 +327,46 @@ $('#cgo').onclick=()=>{const n=$('#cn'),e=$('#ce'),c=$('#cc'),a=$('#c1'),b=$('#c
  if(!n.value.trim())return bad(n,'Informe seu nome');if(!okMail(e.value))return bad(e,'Informe um e-mail válido');if(!c.value)return bad(c,'Selecione seu curso');
  if(a.value.length<8)return bad(a,'A senha precisa de 8 ou mais caracteres');if(a.value!==b.value)return bad(b,'As senhas não conferem');toast('Conta criada');go('login','back')};
 
-// mural
+// mural em formato de feed
 const cats=['Avisos','Caronas','Eventos','Achados'];
 const CAT={Avisos:['#e1e7f6','#1d3b8b','bell'],Caronas:['#e1e7f6','#1d3b8b','bus'],Eventos:['#d9f2e7','#16754f','cal'],Achados:['#fff1d6','#8a5700','pin']};
-let posts=LS('posts',[{id:1,c:'Achados',t:'Garrafa térmica azul encontrada',d:'Deixada na Sala 17, bloco de Salas.',x:'Retirar nos achados e perdidos, na entrada do bloco de salas.',u:'Misael Gomes',w:'5587900000000',e:3},{id:2,c:'Eventos',t:'ScienteX 2026',d:'Oficinas, palestras e muito mais.',x:'Auditório multieventos, UNIVASF Campus Juazeiro.',u:'UNIVASF',w:'5587900000000',e:3},{id:3,c:'Caronas',t:'Campus Juazeiro→CCA',d:'Tenho 2 vagas no carro, saio 16h.',x:'Saída em frente ao bloco de salas.',u:'Ana Souza',w:'5587900000000',e:1}]);
-let mf='Todos';
-function rPosts(anim){chips($('#mf'),['Todos',...cats],mf,v=>{mf=v;rPosts(1)});const l=posts.filter(p=>mf==='Todos'||p.c===mf);
- $('#posts').innerHTML=l.map(p=>{const k=CAT[p.c];return `<article class="card post" data-id="${p.id}"><div class="th" style="--b:${k[0]};--c:${k[1]}">${ic(k[2])}</div><div><span class="tag" style="--c:${k[1]}">${p.c}</span><h3>${p.t}</h3><p>${p.d}</p></div><div class="pf"><div><span>${ic('user')}${p.u}</span><span>${ic('clock')}há 2 h, expira em ${p.e} ${p.e>1?'dias':'dia'}</span></div><button class="btn sm" data-id="${p.id}">Saiba mais</button></div></article>`}).join('')||'<p style="text-align:center;color:var(--gr);margin-top:48px">Nenhum post nesta categoria.<br>Toque em + para criar o primeiro.</p>';
- $$('#posts [data-id]').forEach(b=>b.onclick=e=>{e.stopPropagation();det(+b.dataset.id)});if(anim)fade($('#posts'))}
+const DEF=()=>[{id:1,c:'Achados',t:'Garrafa térmica azul encontrada',d:'Deixada na Sala 17, bloco de Salas. Retirar nos achados e perdidos, na entrada do bloco de salas.',u:'Misael Gomes',ts:Date.now()-72e5},{id:2,c:'Eventos',t:'ScienteX 2026',d:'Oficinas, palestras e muito mais. Auditório multieventos, UNIVASF Campus Juazeiro.',u:'UNIVASF',ts:Date.now()-72e5},{id:3,c:'Caronas',t:'Campus Juazeiro→CCA',d:'Tenho 2 vagas no carro, saio 16h. Saída em frente ao bloco de salas.',u:'Ana Souza',ts:Date.now()-72e5}];
+let posts=LS('posts',DEF()),mf='Todos',chats=LS('chats',{}),cid=null,cfrom='mural';
+const ago=t=>{if(!t)return 'há 2 h';const m=Math.floor((Date.now()-t)/6e4);return m<1?'agora':m<60?`há ${m} min`:m<1440?`há ${Math.floor(m/60)} h`:`há ${Math.floor(m/1440)} d`};
+const first=n=>n.split(' ')[0],ini=n=>n.split(' ').filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
+const canChat=p=>(p.c==='Achados'||p.c==='Caronas')&&p.u!=='Você';
+const media=(p,k)=>p.img?`<img src="${p.img}" alt="${p.t}">`:`<div class="cv" style="--c:${k[1]}">${ic(k[2])}<h2>${p.t}</h2></div>`;
+function rPosts(anim){chips($('#mf'),['Todos','Salvos',...cats],mf,v=>{mf=v;rPosts(1)});const l=posts.filter(p=>mf==='Todos'||(mf==='Salvos'?p.sv:p.c===mf));
+ $('#posts').innerHTML=l.map(p=>{const k=CAT[p.c];return `<article class="fp" data-id="${p.id}"><header class="fh"><span class="av" style="--b:${k[0]};--c:${k[1]}">${ini(p.u)}</span><div><b>${p.u}</b><small>${ago(p.ts)}</small></div></header><div class="fm" style="--b:${k[0]}" data-open>${media(p,k)}<span class="tag" style="--c:${k[1]}">${p.c}</span></div><div class="cp">${p.img?`<b>${p.t}</b>`:''}<p>${p.d}</p></div><div class="fa"><button class="more" data-open>Saiba mais</button>${canChat(p)?`<button class="cb" data-chat>${ic('chat')}Conversar</button>`:'<span></span>'}<button class="sv ${p.sv?'on':''}" data-sv aria-label="Salvar post">${ic('bm')}</button></div></article>`}).join('')||(mf==='Salvos'?'<p style="text-align:center;color:var(--gr);margin:48px 0">Você ainda não salvou nenhum post.<br>Toque no marcador de um post para salvá-lo.</p>':'<p style="text-align:center;color:var(--gr);margin:48px 0">Nenhum post nesta categoria.<br>Toque em + para criar o primeiro.</p>');
+ $$('#posts .fp').forEach(a=>{const id=+a.dataset.id;a.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>det(id));a.querySelector('[data-chat]')?.addEventListener('click',()=>openChat(id,'mural'));
+  const sv=a.querySelector('[data-sv]');sv.onclick=()=>{const p=posts.find(x=>x.id===id);p.sv=!p.sv;SV('posts',posts);sv.classList.toggle('on',p.sv);sv.animate([{transform:'scale(1)'},{transform:'scale(1.3)'},{transform:'scale(1)'}],{duration:D(260),easing:SPR});if(p.sv)toast('Post salvo');else if(mf==='Salvos')a.animate([{opacity:1,transform:'none'},{opacity:0,transform:'scale(.96)'}],{duration:D(200),easing:OUT,fill:'forwards'}).onfinish=()=>rPosts()}});
+ if(anim)fade($('#posts'))}
 function det(id){const p=posts.find(x=>x.id===id),k=CAT[p.c];
- $('#dv').innerHTML=`<div class="th" style="--b:${k[0]};--c:${k[1]};width:100%;height:190px;border-radius:24px;margin-bottom:16px"><span style="transform:scale(2.4);display:grid">${ic(k[2])}</span></div><span class="tag" style="--c:${k[1]}">${p.c}</span><h1 style="font-size:24px;line-height:1.2;margin:6px 0 4px;color:var(--navy)">${p.t}</h1><p style="color:var(--gr)">Publicado há 2 h, expira em ${p.e} ${p.e>1?'dias':'dia'}</p><div class="card" style="margin-top:16px"><b>Descrição</b><p style="margin:8px 0 14px;font-size:15px">${p.d} ${p.x}</p><div style="border-top:1px solid var(--ln);padding-top:12px;display:flex;gap:8px;align-items:center;color:var(--gr)">${ic('user')}Publicado por ${p.u}</div></div><a class="btn gn" href="https://wa.me/${(p.w||'').replace(/\D/g,'')}" target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn alt" href="tel:${p.w||''}">Ligar</a>`;go('detalhe')}
-let nc='Avisos',ne='3 dias';
-function rNovo(){chips($('#nc'),cats,nc,v=>{nc=v;rNovo()});chips($('#ne'),['1 dia','3 dias','7 dias','30 dias'],ne,v=>{ne=v;rNovo()})}rNovo();
+ $('#dv').innerHTML=`<div class="th" style="--b:${k[0]};--c:${k[1]};width:100%;height:${p.img?'auto':'190px'};border-radius:24px;margin-bottom:16px;overflow:hidden">${p.img?`<img src="${p.img}" alt="" style="width:100%;display:block">`:`<span style="transform:scale(2.4);display:grid">${ic(k[2])}</span>`}</div><span class="tag" style="--c:${k[1]}">${p.c}</span><h1 style="font-size:24px;line-height:1.2;margin:6px 0 4px;color:var(--navy)">${p.t}</h1><p style="color:var(--gr)">Publicado ${ago(p.ts)}</p><div class="card" style="margin-top:16px"><b>Descrição</b><p style="margin:8px 0 14px;font-size:15px">${p.d} ${p.x||''}</p><div style="border-top:1px solid var(--ln);padding-top:12px;display:flex;gap:8px;align-items:center;color:var(--gr)">${ic('user')}Publicado por ${p.u}</div></div>${canChat(p)?`<button class="btn" id="dch">${ic('chat')}Conversar com ${first(p.u)}</button>`:''}`;
+ $('#dch')?.addEventListener('click',()=>openChat(id,'detalhe'));go('detalhe')}
+// chat interno (as conversas ficam salvas só neste aparelho)
+const QR={Achados:['Acho que é meu','Onde posso retirar?','Ainda está com você?'],Caronas:['Tem vaga?','Qual o ponto de encontro?','Posso levar uma mochila?']};
+const REP={Achados:['Oi! Pode me dizer uma característica do objeto para eu confirmar?','Certo! Combinamos de você retirar no achados e perdidos.'],Caronas:['Oi! Ainda tenho vaga sim. Qual ponto fica melhor para você?','Combinado! Qualquer mudança eu aviso por aqui.']};
+function bub(m,cls){const d=document.createElement('div');d.className='bb '+(m.me?'me':'o');d.textContent=m.t;$('#msgs').appendChild(d);return d}
+const toBottom=()=>$('#msgs').scrollTo({top:$('#msgs').scrollHeight,behavior:RM?'auto':'smooth'});
+function openChat(id,from){const p=posts.find(x=>x.id===id),k=CAT[p.c];cid=id;cfrom=from;
+ $('#cav').style.cssText=`--b:${k[0]};--c:${k[1]}`;$('#cav').textContent=ini(p.u);$('#cnm').textContent=p.u;$('#cab').textContent='sobre: '+p.t;
+ $('#msgs').innerHTML=`<div class="ctx">Conversa sobre "${p.t}"</div>`;(chats[id]||[]).forEach(bub);
+ const has=(chats[id]||[]).length;$('#qr').innerHTML=QR[p.c].map(x=>`<button>${x}</button>`).join('');$('#qr').style.display=has?'none':'flex';
+ $$('#qr button').forEach(b=>b.onclick=()=>send(b.textContent));go('chat');requestAnimationFrame(()=>$('#msgs').scrollTop=$('#msgs').scrollHeight)}
+function send(t){t=t.trim();if(!t||cid==null)return;const id=cid,p=posts.find(x=>x.id===id),a=chats[id]=chats[id]||[];a.push({me:1,t});bub({me:1,t});SV('chats',chats);$('#qr').style.display='none';toBottom();
+ setTimeout(()=>{if(cid!==id)return;const ty=document.createElement('div');ty.className='bb o typ';ty.innerHTML='<i></i><i></i><i></i>';$('#msgs').appendChild(ty);toBottom();
+  setTimeout(()=>{ty.remove();const r=REP[p.c][a.some(x=>!x.me)?1:0];a.push({t:r});SV('chats',chats);if(cid===id){bub({t:r});toBottom()}},D(1400))},D(500))}
+$('#cbk').onclick=()=>go(cfrom,'back');$('#csd').onclick=()=>{send($('#cin').value);$('#cin').value=''};$('#cin').onkeydown=e=>{if(e.key==='Enter'){send(e.target.value);e.target.value=''}};
+// novo post com foto
+let nc='Avisos',nimg=null;const PK0=$('#pk').innerHTML;
+function rNovo(){chips($('#nc'),cats,nc,v=>{nc=v;rNovo()})}rNovo();
+function compress(file){return new Promise((res,rej)=>{const im=new Image(),u=URL.createObjectURL(file);im.onload=()=>{const s=Math.min(1,1080/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.8))};im.onerror=rej;im.src=u})}
+$('#pk').onclick=()=>$('#nf').click();$('#pk').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('#nf').click()}};
+$('#nf').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{nimg=await compress(f);$('#pk').innerHTML=`<img src="${nimg}" alt="Prévia da foto" style="width:100%;border-radius:14px;display:block"><b style="display:block;margin-top:10px;color:var(--blue);font-size:13px">Trocar foto</b>`}catch(x){toast('Não foi possível ler essa imagem')}};
 $('#ngo').onclick=()=>{const t=$('#nt');if(!t.value.trim())return bad(t,'Informe um título');
- posts.unshift({id:Date.now(),c:nc,t:t.value.trim(),d:$('#nd').value||'Sem descrição.',x:'',u:'Você',w:$('#nw').value,e:parseInt(ne)});SV('posts',posts);['nt','nd','nw'].forEach(i=>$('#'+i).value='');mf='Todos';toast('Post publicado');go('mural','back')};
+ posts.unshift({id:Date.now(),c:nc,t:t.value.trim(),d:$('#nd').value.trim()||'Sem descrição.',u:'Você',ts:Date.now(),img:nimg});const ok=SV('posts',posts);
+ ['nt','nd'].forEach(i=>$('#'+i).value='');nimg=null;$('#nf').value='';$('#pk').innerHTML=PK0;icons($('#pk'));mf='Todos';toast(ok?'Post publicado':'Publicado, mas sem espaço para salvar no aparelho');go('mural','back')};
 
 // calendário
 const MES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
@@ -312,10 +377,18 @@ function rCal(dir){$('#mt').textContent=MES[cmn]+' '+cy;const f=new Date(cy,cmn,
  $$('#cg button').forEach(b=>b.onclick=()=>{sel=sel===b.dataset.k?null:b.dataset.k;$$('#cg button').forEach(x=>x.classList.toggle('sel',x.dataset.k===sel));rEv(1)});
  if(dir)$('#cg').animate([{opacity:0,transform:`translateX(${dir*28}px)`},{opacity:1,transform:'none'}],{duration:D(260),easing:OUT});rEv()}
 function rEv(a){const l=events.filter(e=>sel?e.d===sel:e.d>=TODAY).sort((x,y)=>x.d.localeCompare(y.d));
- $('#ev').innerHTML=l.map(e=>`<div class="card evt"><div class="dt"><b>${+e.d.slice(8)}</b><span>${MES[+e.d.slice(5,7)-1].slice(0,3).toLowerCase()}</span></div><div><h3 style="font-size:16px">${e.t}</h3><p style="color:var(--gr)">${e.s||''}</p></div></div>`).join('')||'<p style="color:var(--gr)">Nenhum evento neste dia.</p>';if(a)fade($('#ev'))}
+ $('#ev').innerHTML=l.map(e=>`<div class="card evt"><div class="dt"><b>${+e.d.slice(8)}</b><span>${MES[+e.d.slice(5,7)-1].slice(0,3).toLowerCase()}</span></div><div style="flex:1"><h3 style="font-size:16px">${e.t}</h3><p style="color:var(--gr)">${e.s||''}</p></div>${e.rem!=null?`<span class="bl" title="Lembrete ativo">${ic('bell')}</span>`:''}</div>`).join('')||'<p style="color:var(--gr)">Nenhum evento neste dia.</p>';if(a)fade($('#ev'))}
 $('#pm').onclick=()=>{if(--cmn<0){cmn=11;cy--}rCal(-1)};$('#nm').onclick=()=>{if(++cmn>11){cmn=0;cy++}rCal(1)};
+// evento personalizado + lembrete
+const RO=[['No dia',0],['1 dia antes',1440],['1 semana antes',10080]];let rs=0;
+const rChips=()=>chips($('#rc'),RO.map(x=>x[0]),RO[rs][0],v=>{rs=RO.findIndex(x=>x[0]===v);rChips()});
+$('#rsw').addEventListener('click',()=>{const on=$('#rsw').classList.contains('on');$('#rv').classList.toggle('on',on);if(on){rChips();try{if('Notification' in window&&Notification.permission==='default')Notification.requestPermission().then(p=>{if(p==='denied')toast('Notificações bloqueadas: o lembrete aparece só dentro do app',3500)})}catch(e){}}});
 $('#dgo').onclick=()=>{const t=$('#dt'),d=$('#dd');if(!t.value.trim())return bad(t,'Informe um título');if(!d.value)return bad(d,'Informe a data');
- events.push({d:d.value,t:t.value.trim(),s:$('#dh').value?'às '+$('#dh').value:'Evento pessoal'});SV('events',events);['dt','dd','dh'].forEach(i=>$('#'+i).value='');toast('Data salva');go('calendario','back')};
+ const on=$('#rsw').classList.contains('on'),tm=$('#dh').value;events.push({d:d.value,t:t.value.trim(),s:tm?'às '+tm:'Evento pessoal',tm:tm||'08:00',rem:on?RO[rs][1]:null});SV('events',events);
+ ['dt','dd','dh'].forEach(i=>$('#'+i).value='');$('#rsw').classList.remove('on');$('#rsw').setAttribute('aria-checked','false');$('#rv').classList.remove('on');rs=0;toast(on?'Evento salvo com lembrete':'Evento salvo');go('calendario','back')};
+function chk(){let ch=0;const now=Date.now();events.forEach(e=>{if(e.rem==null||e.fired)return;const et=new Date(e.d+'T'+(e.tm||'08:00')).getTime();if(et-e.rem*6e4>now)return;e.fired=1;ch=1;
+ if(et>=now-216e5){const q=e.rem===0?'hoje':e.rem===1440?'amanhã':'em 1 semana',txt=`${e.t}, ${q} às ${e.tm||'08:00'}`;toast('Lembrete: '+txt,5000);try{if('Notification' in window&&Notification.permission==='granted')new Notification('UniApp',{body:txt})}catch(x){}}});if(ch)SV('events',events)}
+setInterval(chk,2e4);chk();
 
 // frequência
 let discs=LS('discs',[{n:'Cálculo II',h:60,l:15,f:6},{n:'Estruturas de Dados',h:60,l:15,f:12},{n:'Física Experimental',h:30,l:7,f:7}]);
@@ -352,7 +425,8 @@ function rCard(a){const nm=['seg','ter','qua','qui','sex'];
 // AJUSTE AQUI as coordenadas reais dos pontos (valores aproximados)
 const ST={CCA:{n:'Campus CCA',ll:[-9.3190,-40.5480],p:''},CENTRO:{n:'Campus Centro',ll:[-9.3890,-40.5030],p:''},JUAZ:{n:'Campus Juazeiro',ll:[-9.4150,-40.5200],p:'b'}};
 const ROUTES={cj:['CENTRO','JUAZ'],cc:['CCA','CENTRO','JUAZ']},RC={cj:'#f5a300',cc:'#13234f'};
-const TILE = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+// tiles: CARTO funciona em arquivo local; em site publicado pode usar https://tile.openstreetmap.org/{z}/{x}/{y}.png
+const TILE='https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const BUS={u:[['C','Centro - Juazeiro','CENTRO','10h15','cj'],['F','Juazeiro - CCA','JUAZ','12h10','cc'],['B','Juazeiro - CCA','JUAZ','14h10','cc'],['H','CCA - Juazeiro','CCA','16h10','cc'],['C','Centro - Juazeiro','CENTRO','18h','cj'],['H','CCA - Juazeiro','CCA','22h10','cc']],s:[['E','Juazeiro - CCA','JUAZ','07h30','cc'],['G','CCA - Juazeiro','CCA','10h00','cc'],['C','Centro - Juazeiro','CENTRO','12h00','cj']]};
 const todayKey=()=>{const w=new Date().getDay();return w===0?null:w===6?'s':'u'};
 let bt=todayKey()||'u',bsel=null,map,rl={},mks={},allB,rc={};
@@ -376,7 +450,7 @@ function stop(k){const l=BUS[bt],td=bt===todayKey(),n=now(),here=l.filter(x=>x[2
 async function initMap(){if(map)return;
  if(!window.L){$('#bm').innerHTML='<p style="padding:24px;color:var(--gr)">Mapa indisponível sem conexão com a internet.</p>';return}
  map=L.map('bm',{zoomControl:false,attributionControl:true,dragging:!L.Browser.mobile,tap:false,minZoom:9,maxZoom:18});map.attributionControl.setPrefix(false);
- L.tileLayer(TILE,{attribution:'© Colaboradores do OpenStreetMap © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
+ L.tileLayer(TILE,{attribution:'Rotas fictícias',subdomains:'abcd',maxZoom:19}).addTo(map);
  allB=L.latLngBounds(Object.values(ST).map(s=>s.ll));map.fitBounds(allB,{padding:[48,48]});
  Object.entries(ST).forEach(([k,s])=>{mks[k]=L.marker(s.ll,{keyboard:false,icon:L.divIcon({className:'mkw',html:`<div class="mk ${s.p}"><i></i><span>${s.n}</span></div>`,iconSize:[0,0]})}).addTo(map).on('click',e=>{L.DomEvent.stopPropagation(e);stop(k)})});
  map.on('click',closeStop);new ResizeObserver(()=>map.invalidateSize()).observe($('#bm'));
