@@ -149,6 +149,7 @@ h2.st{font-size:19px;color:var(--navy);margin:20px 0 12px}
 .rv{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s var(--ease),opacity .3s}.rv.on{grid-template-rows:1fr;opacity:1}.rv>div{overflow:hidden}
 .evt .bl{color:var(--gr)}
 [hidden]{display:none!important}
+.card .ch button:not(.on){background:var(--lt)}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -425,7 +426,7 @@ function rCard(a){const nm=['seg','ter','qua','qui','sex'];
 // AJUSTE AQUI as coordenadas reais dos pontos (valores aproximados)
 const ST={CCA:{n:'Campus CCA',ll:[-9.3190,-40.5480],p:''},CENTRO:{n:'Campus Centro',ll:[-9.3890,-40.5030],p:''},JUAZ:{n:'Campus Juazeiro',ll:[-9.4150,-40.5200],p:'b'}};
 const ROUTES={cj:['CENTRO','JUAZ'],cc:['CCA','CENTRO','JUAZ']},RC={cj:'#f5a300',cc:'#13234f'};
-// tiles: CARTO funciona em arquivo local; em site publicado pode usar https://tile.openstreetmap.org/{z}/{x}/{y}.png
+
 const TILE='https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const BUS={u:[['C','Centro - Juazeiro','CENTRO','10h15','cj'],['F','Juazeiro - CCA','JUAZ','12h10','cc'],['B','Juazeiro - CCA','JUAZ','14h10','cc'],['H','CCA - Juazeiro','CCA','16h10','cc'],['C','Centro - Juazeiro','CENTRO','18h','cj'],['H','CCA - Juazeiro','CCA','22h10','cc']],s:[['E','Juazeiro - CCA','JUAZ','07h30','cc'],['G','CCA - Juazeiro','CCA','10h00','cc'],['C','Centro - Juazeiro','CENTRO','12h00','cj']]};
 const todayKey=()=>{const w=new Date().getDay();return w===0?null:w===6?'s':'u'};
@@ -450,7 +451,7 @@ function stop(k){const l=BUS[bt],td=bt===todayKey(),n=now(),here=l.filter(x=>x[2
 async function initMap(){if(map)return;
  if(!window.L){$('#bm').innerHTML='<p style="padding:24px;color:var(--gr)">Mapa indisponível sem conexão com a internet.</p>';return}
  map=L.map('bm',{zoomControl:false,attributionControl:true,dragging:!L.Browser.mobile,tap:false,minZoom:9,maxZoom:18});map.attributionControl.setPrefix(false);
- L.tileLayer(TILE,{attribution:'Rotas fictícias',subdomains:'abcd',maxZoom:19}).addTo(map);
+ L.tileLayer(TILE,{attribution:'Rotas meramente ilustrativas',subdomains:'abcd',maxZoom:19}).addTo(map);
  allB=L.latLngBounds(Object.values(ST).map(s=>s.ll));map.fitBounds(allB,{padding:[48,48]});
  Object.entries(ST).forEach(([k,s])=>{mks[k]=L.marker(s.ll,{keyboard:false,icon:L.divIcon({className:'mkw',html:`<div class="mk ${s.p}"><i></i><span>${s.n}</span></div>`,iconSize:[0,0]})}).addTo(map).on('click',e=>{L.DomEvent.stopPropagation(e);stop(k)})});
  map.on('click',closeStop);new ResizeObserver(()=>map.invalidateSize()).observe($('#bm'));
